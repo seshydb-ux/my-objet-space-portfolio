@@ -185,6 +185,35 @@ h1, h2, h3 { line-height: 1.18; }
 .next-grid h3 { color: var(--copper-dark); font-size: clamp(1.08rem,1.85vw,1.45rem); margin-bottom: 7px; letter-spacing: -.034em; }
 .next-grid p { color: var(--body); word-break: keep-all; }
 .closing-actions { margin-top: clamp(28px,5vw,65px); }
+.document-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 18px;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 7px 13px;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-size: .875rem;
+  font-weight: 730;
+  line-height: 1.45;
+  text-decoration: none;
+  word-break: keep-all;
+  transition: background-color .2s, border-color .2s;
+}
+.document-link:hover { border-color: var(--copper); background: var(--surface); }
+.document-link .file-type { color: var(--copper-dark); font-size: .76rem; white-space: nowrap; }
+.section-copy > .document-link { margin-top: 17px; }
+.document-actions { margin-top: 16px; }
+.research-section .document-actions { margin-top: 24px; }
+.solution-section .document-link { color: var(--night-text); border-color: var(--night-line); }
+.solution-section .document-link:hover { background: #352d26; border-color: var(--gold); }
+.solution-section .file-type { color: var(--gold); }
+.project-documents { margin-top: clamp(33px, 5vw, 65px); padding-top: 18px; border-top: 1px solid #bbab98; }
+.project-documents h3 { font-size: 1.13rem; }
+.documents-list { display: flex; flex-wrap: wrap; gap: 9px; margin: 13px 0 0; padding: 0; list-style: none; }
+.project-documents + .closing-actions { margin-top: 26px; }
 .site-footer { color: var(--muted); font-size: .8rem; }
 .footer-inner { display: flex; flex-wrap: wrap; gap: 4px 27px; justify-content: space-between; padding-block: 21px; }
 .footer-inner strong { color: var(--ink); margin-right: 6px; }
